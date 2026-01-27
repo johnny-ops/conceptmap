@@ -1,0 +1,26 @@
+                    PROCESSING UNITS
+                           |
+        ------------------------------------------------
+        |                                              |
+ MICROPROCESSOR                                MICROCONTROLLER
+        |                                              |
+   "CPU on a chip"                               "Computer on a chip"
+        |                                              |
+  ---------------------                      --------------------------
+  |        |        |                      |     |      |      |
+ALU   Control   Registers                CPU   RAM   ROM   I/O
+                                            Timers  ADC  Peripherals
+        |                                              |
+ External Components Required                 Mostly Internal Components
+        |                                              |
+ ---------------------------                  ---------------------------
+ |        |        |        |                  |        |        |
+ RAM     ROM      I/O    Timers               Minimal External Hardware
+        |                                              |
+ High Processing Power                         Low–Moderate Processing Power
+        |                                              |
+ High Power Consumption                       Low Power Consumption
+        |                                              |
+ Large System Size                            Compact System Size
+        |                                              |
+ Used in PCs & Laptops                        Used in Embedded Systems
